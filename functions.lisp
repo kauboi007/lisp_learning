@@ -7,4 +7,6 @@
 (defun ret ()
     (let ((name (ask))) (setf name (concatenate 'string "hi " name "!")) (format t "~A~%" name) name)
 )
-(ret )
+
+
+(ret );;calling the fn
